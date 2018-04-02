@@ -20,3 +20,7 @@ Yael is a library implementing computationally intensive functions used in large
 Libxkfeng mainly relies on Yael for many swift codes of essential operations for high-dimensional vector processing, such as vector operations, kmeans (including parallel version), etc. 
 
 You can download Yael from https://gforge.inria.fr/projects/yael/. You can also make a reference of installing Yael in your computer to this blog, https://blog.csdn.net/xd227/article/details/48860635.
+
+## Conponent
+### linear order
+Contains the realization of z-order, gray curve and hilbert curve. Including encode and decode.
